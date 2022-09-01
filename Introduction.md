@@ -14,5 +14,5 @@ As such, here are the roles and responsibilities of each team member with regard
 
 * Sean Teo - Team Lead, Front-end Dev
 * Ming Wei - Tech Lead (Architect), Back-end Dev
-* Scott Tan - QA Engineer
+* Scott Tan - QA Engineer, Back-end Dev
 * Virence Pascua - Full-stack Dev, UI/UX Designer
