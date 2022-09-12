@@ -1,6 +1,6 @@
 Employee's and their work-life balance as well as workload management has been a very important pointer to address in the modern age. There has been an increasing focus for the younger working population in addressing the issues arising to overwork, and work-life balance nowadays.
 
-We have been approached by Pharmacy Shop to develop a system that can help in balancing an employee's workload to improve work-life balance. We have been given a number of requirements that are as follows:
+We have been approached by your company, Pharmacy Shop, to develop a system that can help in balancing an employee's workload to improve work-life balance. We have been given a number of requirements that are as follows:
 * Show informative overview of the company’s manpower at any time
 * Employees can see their job assignments, working hours engaged / assigned
 * Employees can indicate to the company that any assigned jobs they are unable to fulfil ahead of time.
